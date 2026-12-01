@@ -1,0 +1,102 @@
+edition       = "2024"
+style_edition = "2024"
+
+color = "Auto"
+
+unstable_features = true
+
+max_width            = 150
+use_small_heuristics = "Default"
+# overrides for use_small_heuristics:
+chain_width = 60
+
+group_imports       = "StdExternalCrate"
+imports_granularity = "Crate"
+imports_indent      = "Block"
+imports_layout      = "Vertical"
+indent_style        = "Block"
+reorder_imports     = true
+merge_imports       = true
+
+merge_derives = true
+
+hard_tabs  = true # tabs my beloved <3
+tab_spaces = 4
+
+match_arm_leading_pipes    = "Never"
+match_arm_indent           = true
+match_arm_blocks           = true
+match_block_trailing_comma = true
+
+trailing_comma     = "Vertical"
+trailing_semicolon = true
+
+blank_lines_lower_bound = 0
+blank_lines_upper_bound = 1
+
+brace_style = "SameLineWhere"
+
+combine_control_expr = false
+
+wrap_comments = true
+comment_width = 100 # seems to not be included in use_small_heuristics...? so here it goes
+
+condense_wildcard_suffixes = true
+
+control_brace_style = "AlwaysSameLine"
+
+empty_item_single_line = true
+
+enum_discrim_align_threshold = 100
+
+fn_params_layout = "Tall"
+fn_single_line   = false
+
+force_explicit_abi = true
+
+format_code_in_doc_comments = true
+
+format_generated_files = false
+
+format_macro_matchers  = true
+format_macro_bodies    = true
+skip_macro_invocations = []
+
+format_strings = true
+
+hex_literal_case = "Lower"
+
+float_literal_trailing_zero = "Never"
+
+inline_attribute_width = 7
+
+normalize_comments       = false
+normalize_doc_attributes = true
+
+overflow_delimited_expr = false
+
+remove_nested_parens = true
+# WHY THE FUCK IS THIS NOT TAKING OFF THE LAST PARENTHESIS PAIR ??????
+# (((((foo))))) -> (foo)
+# WHY????????
+# who the fuck coded this feature.......
+# still keeping it at `true` in hopes of it improving ehhh, though this fuckery seems to be intended somehow????
+
+reorder_impl_items = true
+reorder_modules    = true
+
+short_array_element_width_threshold = 0 # disable
+
+space_after_colon  = true
+space_before_colon = false
+
+spaces_around_ranges = false
+
+struct_field_align_threshold = 0 # disable aligning in structs
+struct_lit_single_line       = true
+
+use_field_init_shorthand = true
+
+use_try_shorthand = true
+
+where_single_line = false
